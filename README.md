@@ -1,2 +1,2 @@
 # Choco
-You Ship: a chocolate themed project. We Ship: A custom tony's chocoloney bar.
+You Ship: a chocolate themed project. We Ship: A custom Tony’s Chocolonely bar.
