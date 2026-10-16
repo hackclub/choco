@@ -17,28 +17,16 @@
 </head>
 <body>
 
-<header class="site-nav">
-  <div class="container nav-inner">
-    <a class="flag" href="https://hackclub.com/" aria-label="Hack Club"><img src="assets/flag-orpheus-top.svg" alt="" width="280" height="158"></a>
-    <a class="brand" href="#top">Choco</a>
-    <nav class="nav-links" aria-label="Site">
-      <a href="#how">How it works</a>
-      <a href="#flavours">Flavours</a>
-      <a href="#rules">Rules</a>
-      <a href="#faq">FAQ</a>
-      <a class="btn btn-sm" href="https://forms.hackclub.com/choco-submission" target="_blank" rel="noopener noreferrer">Submit</a>
-    </nav>
-  </div>
-</header>
+<a class="flag" href="https://hackclub.com/" aria-label="Hack Club"><img src="assets/flag-orpheus-top.svg" alt="" width="280" height="158"></a>
 
-<main id="top">
+<main>
 
-  <!-- ============ HERO ============ -->
   <section class="hero">
     <div class="container hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow">A Hack Club You Ship, We Ship</p>
+        <p class="eyebrow">You Ship, We Ship</p>
         <h1>Make a website about chocolate. Get a chocolate bar.</h1>
+        <p class="sponsor">Sponsored by Jared</p>
         <p class="lede">Build a website about chocolate, or anything chocolate-related. Ship it, and we'll post you a Tony's Chocolonely bar with a custom label.</p>
         <div class="hero-actions">
           <a class="btn" href="https://forms.hackclub.com/choco-submission" target="_blank" rel="noopener noreferrer">Submit your site</a>
@@ -51,13 +39,9 @@
     </div>
   </section>
 
-  <!-- ============ HOW IT WORKS ============ -->
   <section class="how" id="how">
     <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">How it works</p>
-        <h2>Three steps to a chocolate bar.</h2>
-      </div>
+      <h2>How it works</h2>
 
       <ol class="steps">
         <li class="card">
@@ -68,35 +52,25 @@
         <li class="card">
           <span class="num" aria-hidden="true">2</span>
           <h3>Track your time</h3>
-          <p>Log your time with <a href="https://hackatime.hackclub.com/" target="_blank" rel="noopener noreferrer">Hackatime</a> while you build: 2.5 hours for a basic project, up to 5 hours for a fully custom one. You'll need your public Hackatime link when you submit.</p>
+          <p>Log your time with <a href="https://hackatime.hackclub.com/" target="_blank" rel="noopener noreferrer">Hackatime</a> while you build. A basic project (2.5 hours) gets a label with a collage of everyone else's projects, and a fully custom project (5 hours) gets a label with only your project on it. You'll need your public Hackatime link when you submit.</p>
         </li>
         <li class="card">
           <span class="num" aria-hidden="true">3</span>
           <h3>Ship it</h3>
-          <p>Put your site online (GitHub Pages works great), push the code to a public GitHub repo, and fill in the <a href="https://forms.hackclub.com/choco-submission" target="_blank" rel="noopener noreferrer">submission form</a>.</p>
+          <p>Your code has to be in a public GitHub repo. Put your site online (GitHub Pages works great) and fill in the <a href="https://forms.hackclub.com/choco-submission" target="_blank" rel="noopener noreferrer">submission form</a>.</p>
         </li>
       </ol>
-
-      <div class="ship-bar">
-        <p>Once your project is approved, we post you a bar with a Choco label. Spend up to 5 hours on a fully custom project and we'll design a label just for your project.</p>
-      </div>
     </div>
   </section>
 
-  <!-- ============ FLAVOURS ============ -->
-  <!-- Keep in sync with the flavour single select in the Choco Airtable base. -->
   <section class="flavours" id="flavours">
     <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">Flavours</p>
-        <h2>Pick your bar.</h2>
-        <p>You choose your flavour on the submission form.</p>
-      </div>
+      <h2>Flavours</h2>
 
       <ul class="flavour-grid">
         <li class="flavour dark"><span class="choc" aria-hidden="true"></span>Dark</li>
         <li class="flavour dark"><span class="choc" aria-hidden="true"></span>Dark almond sea salt</li>
-        <li class="flavour mixed"><span class="choc" aria-hidden="true"></span>Dark milk pretzel toffee</li>
+        <li class="flavour dark"><span class="choc" aria-hidden="true"></span>Dark milk pretzel toffee</li>
         <li class="flavour milk"><span class="choc" aria-hidden="true"></span>Milk</li>
         <li class="flavour milk"><span class="choc" aria-hidden="true"></span>Milk caramel sea salt</li>
         <li class="flavour milk"><span class="choc" aria-hidden="true"></span>Everything</li>
@@ -104,47 +78,9 @@
     </div>
   </section>
 
-  <!-- ============ RULES ============ -->
-  <section class="rules" id="rules">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">Rules</p>
-        <h2>What you need to submit.</h2>
-      </div>
-      <div class="rules-grid">
-        <div class="card">
-          <h3>Requirements</h3>
-          <ul class="dot-list">
-            <li>You're 13 to 18 years old.</li>
-            <li>One submission per person.</li>
-            <li>Your site is about chocolate or something chocolate-related.</li>
-            <li>It's your own work.</li>
-            <li>Your site is live at a public link.</li>
-            <li>Your code is in a public GitHub repo.</li>
-            <li>You've logged at least 2.5 hours on Hackatime (up to 5 for a fully custom project).</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>On the form</h3>
-          <ul class="dot-list">
-            <li>Your code link and playable link</li>
-            <li>A short description and a screenshot</li>
-            <li>Your public Hackatime link</li>
-            <li>Your GitHub username and Slack ID</li>
-            <li>Your flavour and shipping address</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ FAQ ============ -->
   <section class="faq" id="faq">
     <div class="container faq-inner">
-      <div class="section-head">
-        <p class="eyebrow">FAQ</p>
-        <h2>Questions</h2>
-      </div>
+      <h2>FAQ</h2>
       <details>
         <summary>Do I need to know how to code?</summary>
         <p>No. A simple HTML and CSS page is a great first project. Start small and add to it.</p>
@@ -155,15 +91,11 @@
       </details>
       <details>
         <summary>Where do I host my site?</summary>
-        <p>Anywhere with a public link. GitHub Pages is free and works straight from your repo.</p>
+        <p>Anywhere with a public link, as long as your code is in a public GitHub repo. GitHub Pages is free and works straight from your repo.</p>
       </details>
       <details>
-        <summary>Who designs the label?</summary>
-        <p>We do. Every approved project gets a bar with a Choco label. If you spend up to 5 hours on a fully custom project, we'll design a label just for it.</p>
-      </details>
-      <details>
-        <summary>How do I find my Slack ID?</summary>
-        <p>Post in #what-is-my-slack-id in the <a href="https://hackclub.com/slack/" target="_blank" rel="noopener noreferrer">Hack Club Slack</a> and a bot will reply with it.</p>
+        <summary>What's on the label?</summary>
+        <p>Every approved project gets a Choco label. A basic project (2.5 hours) gets a label with a collage of everyone else's projects, and a fully custom project (5 hours) gets a label with only your project on it!</p>
       </details>
     </div>
   </section>
