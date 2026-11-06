@@ -1,0 +1,8 @@
+{
+  "name": "choco",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@jeremy46231/ferry": "0.4.0"
+  }
+}
